@@ -41,15 +41,15 @@ a:focus-visible{outline:2px solid #E2B659;outline-offset:3px}
 @media (max-width:480px){.ee-call{padding:12px 18px;font-size:16px}}
 /* Početna fotografija stopljena sa pozadinom */
 .ee-hero{position:relative;overflow:hidden;isolation:isolate}
-.ee-hero-img{position:absolute;z-index:-1;top:0;right:0;width:min(64%,1100px);height:100%;object-fit:cover;object-position:62% 28%;filter:saturate(1.04) contrast(1.02);
-  -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 16%,rgba(0,0,0,.85) 36%,#000 52%),linear-gradient(0deg,transparent 0%,#000 22%),linear-gradient(180deg,transparent 0%,#000 10%);
-  -webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 16%,rgba(0,0,0,.85) 36%,#000 52%),linear-gradient(0deg,transparent 0%,#000 22%),linear-gradient(180deg,transparent 0%,#000 10%);mask-composite:intersect}
+.ee-hero-img{position:absolute;z-index:-1;top:0;right:max(24px,calc((100% - 1200px) / 2));height:100%;width:auto;aspect-ratio:1206 / 2144;object-fit:cover;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 7%,#000 93%,transparent 100%),linear-gradient(0deg,transparent 0%,#000 6%,#000 94%,transparent 100%);
+  -webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,#000 7%,#000 93%,transparent 100%),linear-gradient(0deg,transparent 0%,#000 6%,#000 94%,transparent 100%);mask-composite:intersect}
 .ee-hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60% 70% at 78% 40%,rgba(255,214,160,.10),transparent 70%),linear-gradient(90deg,rgba(28,23,20,.55) 0%,rgba(28,23,20,0) 45%)}
 #vrh{min-height:600px}
-@media (max-width:1100px){.ee-hero-img{width:72%;opacity:.85}}
+@media (max-width:1100px){.ee-hero-img{opacity:.55}}
 @media (max-width:860px){
-  .ee-hero-img{position:relative;display:block;width:100%;height:min(115vw,520px);opacity:1;object-position:58% 25%;
-    -webkit-mask-image:linear-gradient(0deg,transparent 0%,#000 45%);-webkit-mask-composite:source-over;mask-image:linear-gradient(0deg,transparent 0%,#000 45%);mask-composite:add}
+  .ee-hero-img{position:relative;display:block;right:auto;width:100%;height:auto;aspect-ratio:1206 / 2144;opacity:1;
+    -webkit-mask-image:linear-gradient(0deg,transparent 0%,#000 22%);-webkit-mask-composite:source-over;mask-image:linear-gradient(0deg,transparent 0%,#000 22%);mask-composite:add}
   .ee-hero::after{background:none}
   #vrh{min-height:0;margin-top:-120px;padding-top:0;padding-bottom:72px;position:relative}
 }
@@ -331,7 +331,7 @@ a:focus-visible{outline:2px solid #E2B659;outline-offset:3px}
 </header>
 
 <div class="ee-hero" style="background: radial-gradient(70% 90% at 72% 45%, rgba(255, 214, 160, 0.16) 0%, rgba(255, 214, 160, 0) 60%), radial-gradient(95% 125% at 18% 18%, #4B3A2F 0%, #33271F 36%, #1C1714 74%, #0E0D12 100%)">
-<img class="ee-hero-img" src="images/prvi-ples.jpg" alt="Mladenci u prvom plesu, u teškom dimu i uz fontane iskri">
+<img class="ee-hero-img" src="images/kolaz.jpg" width="1206" height="2144" alt="Kolaž sa venčanja: noćni vatromet, konfete kod torte, prvi ples u dimu sa balonima u obliku srca i fontane iskri">
 <section id="vrh" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 104px; display: flex; align-items: center">
 <div class="ee-hero-text" style="flex: 0 1 600px; min-width: 0; display: flex; flex-direction: column; gap: 30px">
 <p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #E2B659">Vaša ljubav, naša magija</p>
@@ -472,6 +472,16 @@ Radimo na teritoriji cele Srbije i u regionu.</p>
 <h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 24px">Konfete</h3>
 <p style="margin: 0; color: #C9C3B8; font-size: 16px">Konfete u boji po izboru, za prvi bračni poljubac, ulazak u salu ili vrhunac večeri.</p>
 <a target="_blank" rel="noopener" href="https://www.instagram.com/reel/DYzfPa5N53u/" style="align-self: flex-start; padding: 10px 0; font-size: 15px; font-weight: 600; color: #E2B659">Video na Instagramu</a>
+</div>
+</article>
+
+<article style="min-width: 0; display: flex; flex-direction: column; border-radius: 16px; overflow: hidden; background: #1B1A22; border: 1px solid #2A2833">
+<video controls playsinline preload="none" poster="images/video-bljesak-vatromet.jpg" aria-label="Snimak: bljesak vatromet obasja mladence koji plešu u dimu" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; background: #0E0D12">
+<source src="videos/bljesak-vatromet.mp4" type="video/mp4">
+</video>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: Marcellus, serif; font-weight: 400; font-size: 24px">Bljesak vatromet</h3>
+<p style="margin: 0; color: #C9C3B8; font-size: 16px">Snažan svetlosni bljesak koji u deliću sekunde stvara spektakularan efekat, idealan za naglašavanje najvažnijih trenutaka proslave.</p>
 </div>
 </article>
 
